@@ -1,0 +1,9 @@
+{
+  "train_loss": 0.004420772660523653,
+  "train_accuracy": 0.9992044568061829,
+  "test_loss": 0.03402384743094444,
+  "test_accuracy": 0.9888888597488403,
+  "train_size": 1257,
+  "validation_size": 270,
+  "test_size": 270
+}
